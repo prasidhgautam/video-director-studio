@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Video Director</title><link rel="stylesheet" href="/studio.css"></head>
+<body>
+<header><strong><svg width="32" height="32" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#c2f67b"/><path fill="#121511" d="M6 8h5l5 11 5-11h5l-8 16h-4z"/><path d="m14 7 5 3-5 3" fill="#121511"/></svg> Video Director</strong><span id="name"></span><span id="saved">Local workspace</span><select id="mode" aria-label="Processing mode"><option value="free">Free · Local</option><option value="paid">Paid APIs</option></select><button id="home">Projects</button><button id="download" hidden>Download MP4 ↓</button><button class="primary" id="render" hidden>Render MP4 ↗</button></header>
+<div id="error" hidden role="alert"></div>
+<main id="setup">
+<div class="eyebrow">01 &nbsp; / &nbsp; MEDIA</div><h1>Start a new edit<span>.</span></h1>
+<p>Bring in your footage and a reel to compare it with. Edits and exports run on this Mac. Paid transcription requires separate confirmation.</p>
+<form id="form"><label>Project name<input type="text" maxlength="90" id="title" placeholder="Untitled edit"></label>
+<div class="pair">
+<label class="drop" id="dropRaw"><input type="file" accept="video/*,.mov,.mkv" id="rawFile"><svg viewBox="0 0 48 48"><rect x="5" y="10" width="38" height="28" rx="6"/><path d="M21 18l10 6-10 6zM11 11v26m26-26v26"/></svg><b>Raw footage</b><span>Drop video or <u>choose a file</u></span><small>MP4 · MOV · WEBM · MKV</small></label>
+<label class="drop" id="dropRef"><input type="file" accept="video/*,.mov,.mkv" id="refFile"><svg viewBox="0 0 48 48"><rect x="17" y="5" width="22" height="33" rx="4"/><path d="M12 12H9v29q0 2 3 2h19M24 16l8 5-8 5z"/></svg><b>Reference reel</b><span>Drop video or <u>choose a file</u></span><small>OPTIONAL · VIDEO ONLY</small></label>
+</div>
+<div class="choices"><div><label><input id="speech" type="checkbox"> Transcribe English speech locally</label><label><input id="pace" type="checkbox" disabled> Match reference cut spacing</label></div><button id="build" class="primary">Build storyboard &nbsp; →</button></div>
+</form>
+<div class="labelrow" style="margin-top:18px"><button id="demo">Try First Light</button><small>9s · 3 scenes · Free local demo</small></div><section id="recents"></section></main>
+<main id="editor" hidden>
+<div class="grid"><aside><div class="labelrow"><h3>Storyboard</h3><small id="count"></small></div>
+<progress id="progress"></progress><div id="scenes"></div><div class="actions"><button id="up">↑ Up</button><button id="down">↓ Down</button><button id="remove">Remove</button></div></aside>
+<article>
+<div class="labelrow"><div class="tabs"><button id="single">Edit</button><button id="compare">Compare</button></div><small id="size"></small></div>
+<div id="screens"><div id="left"><small>REFERENCE</small><video muted playsinline id="ref"></video><input type="range" aria-label="Reference time" id="refSeek" step=".01" min="0"><label><input type="checkbox" id="link" checked> Sync by progress</label></div>
+<div id="right"><small>YOUR EDIT</small><div id="stage"><video playsinline id="video"></video><canvas id="composite"></canvas></div></div></div>
+<div id="insights" hidden></div><div id="transport"><button id="play">▶ Play</button><button id="loop">Loop scene</button><time id="clock"></time></div>
+<input type="range" id="seek" min="0" value="0" step=".005" aria-label="Edit time">
+<div class="labelrow"><small id="refStats"></small><button id="split">Split at playhead</button></div>
+</article>
+<aside id="inspector"><div class="labelrow"><h3 id="sceneTitle"></h3><button id="undo">Undo</button></div>
+<div class="duo"><label>Source in · s<input type="number" id="start" min="0" step=".01"></label><label>Source out · s<input type="number" id="end" min="0" step=".01"></label></div>
+<div class="actions"><button id="browse">225 presets</button><button id="suggest">Suggest locally</button></div><button id="skillOpen">73 skills · Open workbench</button><button id="clearGraphic" hidden>Clear custom effect</button><div id="layers"></div>
+<div id="paidTools" hidden><select id="provider"><option value="scribe">ElevenLabs Scribe v2</option><option value="whisper">OpenAI Whisper</option></select><button id="transcribe">Transcribe scene</button><button id="smart">Suggest with OpenAI</button><small id="keyState"></small></div>
+<label>Caption<textarea rows="3" id="text" maxlength="260" placeholder="Write a caption…"></textarea></label>
+<div class="duo"><label>Caption in · s<input type="number" id="on" step=".01"></label><label>Caption out · s<input type="number" id="off" step=".01"></label></div>
+<label>Caption height <output id="percent"></output><input type="range" id="y" min="10" max="90"></label>
+<label><input type="checkbox" id="zoom"> Punch in · 1.11×</label>
+<details id="options"><summary>Graphics &amp; typography</summary>
+<label>Graphic title or logo text<input type="text" maxlength="100" id="graphic" placeholder="Defaults to caption"></label>
+<div class="duo"><label>Font<select id="font"><option>Arial</option><option>Georgia</option><option>Courier New</option></select></label>
+<label>Animation<select id="speed"><option>0.5</option><option>1</option><option>1.5</option><option>2</option></select></label></div>
+<label>Accent <input id="accent" type="color"><button id="defaultColor">Reset</button></label>
+<label>Chart / offer %<input type="number" id="value" min="0" max="100"></label></details>
+<details><summary>Project media &amp; voiceover</summary>
+<label>Cutaway video<select id="broll"></select></label><label>Overlay<select id="art"></select></label><button id="cutout">Isolate centred object</button><label>Audio<select id="sound"></select></label>
+<label>Mix level<input type="range" min="0" max="1" step=".01" id="volume"></label>
+<small>Muted cutaway video, PNG, JPG, SVG, PDF page 1 or audio up to 30 min. Each starts at scene in.</small>
+<input id="assetFile" type="file" accept="video/*,image/png,image/jpeg,image/webp,image/svg+xml,application/pdf,audio/*">
+<button id="beat">Next audio peak</button><button id="record">Record voiceover</button>
+</details>
+<details><summary>World map</summary><small>Optional location pin · Natural Earth</small>
+<div class="duo"><label>Latitude<input type="number" step="any" min="-90" max="90" id="lat"></label><label>Longitude<input type="number" step="any" min="-180" max="180" id="lon"></label></div>
+<button id="map">Add map overlay</button></details><label>Director’s notes<textarea id="note" rows="2" placeholder="For review only, excluded from export"></textarea></label>
+<button class="primary" id="ok">Approve scene</button></aside></div>
+<footer><div><h3>Final review</h3><span id="decision"></span></div><select aria-label="Export size" id="scale"><option value="1">Source size</option><option value="2">2× upscale</option></select><button id="rights">Rights report</button><button id="timeline">Timeline ↓</button><button id="approve">Approve storyboard</button></footer>
+</main>
+<dialog id="desk"><div class="labelrow"><h3>Skill workbench</h3><button id="skillClose">Done</button></div>
+ <div class="pair"><div><small id="skillCount"></small><input id="findSkill" type="search" placeholder="Find a skill or category" aria-label="Find skill"><select id="skillList" size="14" aria-label="Select skill"></select></div>
+ <div id="skillPanel"><small id="skillCode"></small><h2 id="skillTitle"></h2><p id="skillHelp"></p><p id="skillLimit"></p>
+ <p id="optimizeHint">Run ./director optimize source.glb smaller.glb in the bundle folder.</p>
+ <p id="ffmpegHint">Run ./director media --help for the FFmpeg toolbox.</p>
+ <label>Inputs · replace the example<textarea id="skillInput" rows="4" maxlength="2000"></textarea></label>
+ <select id="variation" aria-label="Motion card variation"><option value="0">Byline</option><option value="1">Compass</option><option value="2">Arc</option><option value="3">Wave</option><option value="4">Headline</option><option value="5">Frame</option><option value="6">Ticket</option><option value="7">Echo</option></select>
+ <pre id="skillOutput" aria-live="polite"></pre><div class="actions"><button id="labLink">Open 3D lab ↗</button><button id="skillSave">Save</button><button id="skillApply" class="primary">Apply</button></div>
+ </div></div></dialog>
+<dialog id="library">
+<div class="labelrow"><div><div class="eyebrow">STUDIO LIBRARY &nbsp; / &nbsp; 225</div><h2>Scene presets</h2></div><button id="closeLibrary">Done</button></div>
+<div class="duo"><select id="family" aria-label="Preset family"></select><input type="search" id="search" placeholder="Search all presets" aria-label="Search presets"></div>
+<p>Choose one per family. Click an active preset to remove it. Move over a tile to preview motion.</p>
+<label><input id="footageTiles" type="checkbox"> Preview on footage</label><section id="tiles"></section></dialog>
+<dialog id="dialog"><h2 id="question"></h2><p id="description"></p><div class="actions"><button id="cancel">Cancel</button><button class="primary" id="confirm">Confirm</button></div></dialog>
+<div id="working" hidden><div><i></i><h2 id="status"></h2><p>Processing locally. Keep this window open.</p></div></div>
+<script src="/skills.js"></script><script src="/outputs.js"></script><script src="/run.js"></script><script src="/graphics.js"></script><script src="/presets.js"></script><script src="/studio.js"></script><script src="/library.js"></script><script src="/workbench.js"></script></body></html>

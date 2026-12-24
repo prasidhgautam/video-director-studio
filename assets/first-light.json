@@ -1,0 +1,27 @@
+[
+  {
+    "text": "FIRST LIGHT",
+    "note": "Open wide. Let the first balloon rise before the close-up.",
+    "zoom": false,
+    "fx": {
+      "caption": "caption-20"
+    }
+  },
+  {
+    "text": "Above the ridge",
+    "note": "Punch in at the reference cut. Keep the caption below the balloon.",
+    "zoom": true,
+    "fx": {
+      "caption": "caption-20"
+    }
+  },
+  {
+    "text": "Into the morning",
+    "note": "Ease back to the wide view. Hold the horizon to the end.",
+    "zoom": false,
+    "fx": {
+      "caption": "caption-20",
+      "camera": "camera-11"
+    }
+  }
+]

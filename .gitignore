@@ -1,0 +1,19 @@
+.env*
+*.pem
+*.key
+.DS_Store
+*.log
+*.pyc
+__pycache__/
+node_modules/
+.venv/
+.tools/
+checks/
+projects/
+dist/
+*.mp4
+!Studio samples/*.mp4
+studio/lab-bundle.js
+
+!docs/media/first-light.mp4
+!docs/media/walkthrough.mp4

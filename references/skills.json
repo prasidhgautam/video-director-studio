@@ -1,0 +1,440 @@
+[
+  {
+    "id": "creative-brief",
+    "title": "Creative brief",
+    "category": "Production",
+    "limit": ""
+  },
+  {
+    "id": "brand-motion-guidelines",
+    "title": "Motion style guide",
+    "category": "Production",
+    "limit": ""
+  },
+  {
+    "id": "client-revisions",
+    "title": "Revision tracker",
+    "category": "Production",
+    "limit": ""
+  },
+  {
+    "id": "motion-pricing",
+    "title": "Estimate",
+    "category": "Production",
+    "limit": ""
+  },
+  {
+    "id": "video-delivery-specs",
+    "title": "Delivery check",
+    "category": "Production",
+    "limit": ""
+  },
+  {
+    "id": "ffmpeg-skill",
+    "title": "Media operations",
+    "category": "Production",
+    "limit": ""
+  },
+  {
+    "id": "reverse-any-video",
+    "title": "Reference breakdown",
+    "category": "Production",
+    "limit": "Recovers timing and estimated movement. Does not reconstruct hidden layers or copy templates."
+  },
+  {
+    "id": "style-sampling",
+    "title": "Style sampler",
+    "category": "Production",
+    "limit": "Uses measured characteristics and original designs."
+  },
+  {
+    "id": "figma",
+    "title": "Design frames",
+    "category": "Production",
+    "limit": "Imports local exports and tokens. No Figma account, component sync or remote import."
+  },
+  {
+    "id": "motion-art-direction",
+    "title": "Visual direction",
+    "category": "Production",
+    "limit": ""
+  },
+  {
+    "id": "shot-composition",
+    "title": "Composition",
+    "category": "Production",
+    "limit": ""
+  },
+  {
+    "id": "color-motion",
+    "title": "Colour contrast",
+    "category": "Production",
+    "limit": ""
+  },
+  {
+    "id": "slideshow",
+    "title": "Slide deck",
+    "category": "Story & campaigns",
+    "limit": "Linear local deck with keyboard navigation."
+  },
+  {
+    "id": "short-form-video",
+    "title": "Short reel",
+    "category": "Story & campaigns",
+    "limit": ""
+  },
+  {
+    "id": "youtube-intro-outro",
+    "title": "Channel bookends",
+    "category": "Story & campaigns",
+    "limit": ""
+  },
+  {
+    "id": "photo-slideshow",
+    "title": "Photo sequence",
+    "category": "Story & campaigns",
+    "limit": ""
+  },
+  {
+    "id": "product-demo-video",
+    "title": "Product walkthrough",
+    "category": "Story & campaigns",
+    "limit": ""
+  },
+  {
+    "id": "ad-creative-video",
+    "title": "Ad variants",
+    "category": "Story & campaigns",
+    "limit": ""
+  },
+  {
+    "id": "promo-video",
+    "title": "Offer sequence",
+    "category": "Story & campaigns",
+    "limit": ""
+  },
+  {
+    "id": "launch-video",
+    "title": "Launch sequence",
+    "category": "Story & campaigns",
+    "limit": ""
+  },
+  {
+    "id": "testimonial-video",
+    "title": "Quote sequence",
+    "category": "Story & campaigns",
+    "limit": ""
+  },
+  {
+    "id": "repo-launch-video",
+    "title": "Release walkthrough",
+    "category": "Story & campaigns",
+    "limit": ""
+  },
+  {
+    "id": "presentation-video",
+    "title": "Timed presentation",
+    "category": "Story & campaigns",
+    "limit": ""
+  },
+  {
+    "id": "explainer-video",
+    "title": "Explainer",
+    "category": "Story & campaigns",
+    "limit": ""
+  },
+  {
+    "id": "wrapped-video",
+    "title": "Retrospective",
+    "category": "Story & campaigns",
+    "limit": ""
+  },
+  {
+    "id": "talking-head",
+    "title": "Recorded presenter",
+    "category": "Story & campaigns",
+    "limit": "Uses real source footage. No face synthesis, voice cloning or lip generation."
+  },
+  {
+    "id": "talking-head-b-roll",
+    "title": "Dialogue cutaways",
+    "category": "Story & campaigns",
+    "limit": ""
+  },
+  {
+    "id": "captions",
+    "title": "Caption styles",
+    "category": "Graphics",
+    "limit": "Original treatments replace the personal-only pack."
+  },
+  {
+    "id": "caption-animation",
+    "title": "Timed emphasis",
+    "category": "Graphics",
+    "limit": ""
+  },
+  {
+    "id": "kinetic-typography",
+    "title": "Kinetic headline",
+    "category": "Graphics",
+    "limit": ""
+  },
+  {
+    "id": "lower-thirds",
+    "title": "Speaker strip",
+    "category": "Graphics",
+    "limit": ""
+  },
+  {
+    "id": "countdown-video",
+    "title": "Countdown",
+    "category": "Graphics",
+    "limit": ""
+  },
+  {
+    "id": "text-message-animation",
+    "title": "Conversation",
+    "category": "Graphics",
+    "limit": ""
+  },
+  {
+    "id": "motion-design",
+    "title": "Easing study",
+    "category": "Graphics",
+    "limit": ""
+  },
+  {
+    "id": "animation-principles",
+    "title": "Anticipation and settle",
+    "category": "Graphics",
+    "limit": ""
+  },
+  {
+    "id": "logo-animation",
+    "title": "Mark reveal",
+    "category": "Graphics",
+    "limit": ""
+  },
+  {
+    "id": "motion-background",
+    "title": "Ambient pattern",
+    "category": "Graphics",
+    "limit": ""
+  },
+  {
+    "id": "hop-studio-motion",
+    "title": "Motion cards",
+    "category": "Graphics",
+    "limit": "Independent designs. No Hop source files or service."
+  },
+  {
+    "id": "after-effects",
+    "title": "Composition handoff",
+    "category": "Graphics",
+    "limit": "The JSX file requires After Effects to execute. Canvas preview and MP4 stay local."
+  },
+  {
+    "id": "remotion-video",
+    "title": "Frame sequence",
+    "category": "Graphics",
+    "limit": "Local Canvas renderer replaces Remotion. No React composition import."
+  },
+  {
+    "id": "generative-illustration",
+    "title": "Procedural landscape",
+    "category": "Graphics",
+    "limit": ""
+  },
+  {
+    "id": "animated-infographic",
+    "title": "Percent reveal",
+    "category": "Data & explanation",
+    "limit": ""
+  },
+  {
+    "id": "chart-animation",
+    "title": "Ranked bars",
+    "category": "Data & explanation",
+    "limit": ""
+  },
+  {
+    "id": "diagram-animation",
+    "title": "Process diagram",
+    "category": "Data & explanation",
+    "limit": ""
+  },
+  {
+    "id": "isometric-animation",
+    "title": "Isometric columns",
+    "category": "Data & explanation",
+    "limit": ""
+  },
+  {
+    "id": "whiteboard-animation",
+    "title": "Draw-on board",
+    "category": "Data & explanation",
+    "limit": ""
+  },
+  {
+    "id": "map-animation",
+    "title": "Route map",
+    "category": "Data & explanation",
+    "limit": ""
+  },
+  {
+    "id": "manim",
+    "title": "Math plot",
+    "category": "Data & explanation",
+    "limit": "Local quadratic plotter. Arbitrary Manim Python scenes are outside this renderer."
+  },
+  {
+    "id": "speech",
+    "title": "Voiceover session",
+    "category": "Audio",
+    "limit": "Recorded narration only. No speech synthesis."
+  },
+  {
+    "id": "soundtrack",
+    "title": "Cue sheet",
+    "category": "Audio",
+    "limit": "Works only with supplied audio. No music generation."
+  },
+  {
+    "id": "beat-sync-editing",
+    "title": "Beat cuts",
+    "category": "Audio",
+    "limit": "Detects attacks, which can differ from musical beats."
+  },
+  {
+    "id": "audiogram",
+    "title": "Waveform",
+    "category": "Audio",
+    "limit": ""
+  },
+  {
+    "id": "60fps-animation",
+    "title": "High frame rate",
+    "category": "Web motion",
+    "limit": ""
+  },
+  {
+    "id": "accessible-animation",
+    "title": "Reduced motion",
+    "category": "Web motion",
+    "limit": ""
+  },
+  {
+    "id": "ascii-animation",
+    "title": "Character video",
+    "category": "Web motion",
+    "limit": ""
+  },
+  {
+    "id": "glassmorphism",
+    "title": "Translucent card",
+    "category": "Web motion",
+    "limit": ""
+  },
+  {
+    "id": "gsap-web",
+    "title": "Scroll timeline",
+    "category": "Web motion",
+    "limit": "Native browser timeline. No GSAP dependency."
+  },
+  {
+    "id": "javascript-animation",
+    "title": "Canvas loop",
+    "category": "Web motion",
+    "limit": ""
+  },
+  {
+    "id": "lottie-animation",
+    "title": "Vector animation",
+    "category": "Web motion",
+    "limit": ""
+  },
+  {
+    "id": "micro-interaction",
+    "title": "Press feedback",
+    "category": "Web motion",
+    "limit": ""
+  },
+  {
+    "id": "page-transition-animation",
+    "title": "Page switch",
+    "category": "Web motion",
+    "limit": ""
+  },
+  {
+    "id": "svg-animation",
+    "title": "Path draw",
+    "category": "Web motion",
+    "limit": ""
+  },
+  {
+    "id": "particle-system",
+    "title": "Particle field",
+    "category": "Web motion",
+    "limit": ""
+  },
+  {
+    "id": "shader-glsl",
+    "title": "Shader field",
+    "category": "Web motion",
+    "limit": ""
+  },
+  {
+    "id": "threejs-asset-pipeline",
+    "title": "Optimize GLB",
+    "category": "3D lab",
+    "limit": ""
+  },
+  {
+    "id": "threejs-audio",
+    "title": "Spatial audio",
+    "category": "3D lab",
+    "limit": ""
+  },
+  {
+    "id": "threejs-exporters",
+    "title": "3D exchange",
+    "category": "3D lab",
+    "limit": ""
+  },
+  {
+    "id": "threejs-labels",
+    "title": "Object labels",
+    "category": "3D lab",
+    "limit": ""
+  },
+  {
+    "id": "threejs-performance",
+    "title": "Scene profiling",
+    "category": "3D lab",
+    "limit": ""
+  },
+  {
+    "id": "threejs-physics",
+    "title": "Rigid body drop",
+    "category": "3D lab",
+    "limit": ""
+  },
+  {
+    "id": "threejs-react-three-fiber",
+    "title": "React scene",
+    "category": "3D lab",
+    "limit": ""
+  },
+  {
+    "id": "threejs-webxr",
+    "title": "Immersive preview",
+    "category": "3D lab",
+    "limit": "Requires a compatible XR browser and headset."
+  },
+  {
+    "id": "iart-threejs-animation",
+    "title": "3D hero",
+    "category": "3D lab",
+    "limit": ""
+  }
+]

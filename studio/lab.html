@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Video Director · 3D lab</title>
+<link href="/studio.css" rel="stylesheet">
+<header><strong>Video Director / 3D lab</strong><span id="saved">Local only</span></header>
+<main style="padding:24px;max-width:1100px;margin:auto">
+<div id="viewport" style="height:54vh;position:relative;background:#131720;overflow:hidden;border-radius:16px"><strong id="anchor" style="position:absolute;pointer-events:none;background:#121514bb;padding:6px;z-index:2"></strong></div>
+<p id="stats" role="status">Starting WebGL…</p>
+<div class="actions" style="flex-wrap:wrap"><button id="orbit">Orbit</button><button id="physics">Drop body</button><button id="field">Shader</button><button id="react">React scene</button><button id="xr">Enter VR</button></div>
+<div class="pair"><label>Self-contained GLB<input type="file" id="model" accept=".glb"></label><label>Cleared positional audio<input type="file" id="soundFile" accept="audio/*"></label></div>
+<button id="audio">Play / pause sound</button>
+<select id="format" aria-label="Export format"><option>GLB</option><option>STL</option><option>OBJ</option><option>USDZ</option></select>
+<button id="capture">Record 5s cutaway</button><button id="export" class="primary">Export model</button>
+<p id="notice">Drag to rotate. Scroll to dolly. Export applies to the orbit model. Select Orbit to return from a preview.</p>
+</main><script src="/lab-bundle.js"></script></html>

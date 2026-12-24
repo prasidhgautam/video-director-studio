@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -eo pipefail
+root="$(cd "$(dirname "$0")" && pwd)"
+source "$root/activate.sh"
+case "${1:-}" in
+  skills|skill) exec "$STUDIO_NODE" "$root/studio/cli.cjs" "$@" ;;
+  optimize) shift; exec "$STUDIO_NODE" "$root/studio/optimize.mjs" "$@" ;;
+  media) shift; exec "$FASTER_PYTHON" "$root/scripts/media.py" "$@" ;;
+esac
+exec "$root/.venv/bin/python" "$root/scripts/director.py" "$@"

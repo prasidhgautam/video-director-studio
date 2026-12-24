@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Director"
+  short_description: "Plan, preview, render and verify multi-stage video edits"
+  default_prompt: "Use $video-director to turn my footage and reference into a timed storyboard and a verified edit."

@@ -1,0 +1,6 @@
+numpy==2.4.6
+opencv-python-headless==5.1.0.95
+OpenTimelineIO==0.18.1
+pillow==13.0.0
+pypdfium2==5.16.0
+PyYAML==6.0.3

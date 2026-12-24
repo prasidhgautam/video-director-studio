@@ -1,0 +1,5 @@
+export EDIT_HOME="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+export PATH="$EDIT_HOME/.venv/bin:$PATH"
+export STUDIO_NODE="$(command -v node)"
+export FASTER_PYTHON="$EDIT_HOME/.venv/bin/python"
+export WHISPER_MODEL="$EDIT_HOME/.tools/models/tiny.en"
